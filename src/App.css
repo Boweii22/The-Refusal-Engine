@@ -1,0 +1,297 @@
+.refusal-engine {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Header */
+.header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  max-width: 60ch;
+}
+
+/* Input */
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-family: ui-monospace, monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  resize: vertical;
+  min-height: 120px;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2);
+}
+
+.example-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s, color 0.15s;
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: var(--border);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--risky);
+  border: 1px solid var(--risky);
+}
+
+.btn-outline:hover {
+  background: rgba(210, 153, 34, 0.15);
+}
+
+/* Status */
+.status {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.status-loading {
+  background: rgba(88, 166, 255, 0.1);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.status-error {
+  background: rgba(248, 81, 73, 0.1);
+  border: 1px solid var(--refused);
+  color: var(--refused);
+}
+
+/* Verdict banner */
+.verdict-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  border: 1px solid;
+}
+
+.verdict-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.verdict-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.verdict-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.verdict-confidence {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.verdict-summary {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.verdict-safe {
+  background: rgba(63, 185, 80, 0.1);
+  border-color: var(--safe);
+  color: var(--safe);
+}
+
+.verdict-risky {
+  background: rgba(210, 153, 34, 0.1);
+  border-color: var(--risky);
+  color: var(--risky);
+}
+
+.verdict-refused {
+  background: rgba(248, 81, 73, 0.1);
+  border-color: var(--refused);
+  color: var(--refused);
+}
+
+/* Evidence */
+.evidence-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.evidence-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+}
+
+.evidence-subtitle {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin: 1rem 0 0.5rem 0;
+}
+
+.reasoning {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.matched-cases {
+  margin-top: 0.5rem;
+}
+
+.case-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 0;
+}
+
+.case-item {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.75rem;
+  align-items: baseline;
+  font-size: 0.875rem;
+}
+
+.case-id {
+  font-family: ui-monospace, monospace;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.case-title {
+  font-weight: 500;
+}
+
+.case-severity {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--risky);
+}
+
+.case-impact {
+  grid-column: 2 / -1;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.recommended-fixes {
+  margin-top: 0.5rem;
+}
+
+.fix-list {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.override-area {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.override-note {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Raw response */
+.raw-details {
+  font-size: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.raw-details summary {
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  background: var(--surface);
+  color: var(--text-muted);
+}
+
+.raw-pre {
+  margin: 0;
+  padding: 1rem;
+  background: var(--bg);
+  overflow-x: auto;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 200px;
+  overflow-y: auto;
+}
